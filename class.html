@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pottery Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="buttons-container">
+    <h1>Book a class</h1>
+
+    <div class="info">
+        <label>Your name</label>
+        <input id="name" placeholder="Type your name">
+    </div>
+
+    <div class="info">
+        <label>Phone or email</label>
+        <input id="contact" placeholder="Type your phone or email">
+    </div>
+
+    <div class="info">
+        <label>Class</label>
+        <select id="select-class">
+            <option>Hand building, R450.00</option>
+            <option>Wheel throwing, R600.00</option>
+            <option>Glaze morning, R500.00</option>
+        </select>
+    </div>
+
+    <div class="info">
+        <label>Date preferred</label>
+        <input id="date" placeholder="Type date perferred">
+    </div>
+    <br>
+    <button onclick="requestBooking()">Request booking</button>
+    <p class="white-line"></p>
+    <br>
+    <br>
+    <div class="addBtns">
+        <a href="index.html"><button>Back to Home</button></a>
+      </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
